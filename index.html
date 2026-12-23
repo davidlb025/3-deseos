@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tres Deseos</title>
+<body><main>
+<canvas id="felt"></canvas><canvas id="scene"></canvas>
+<header><button id="menu" title="Menú principal"><span id="logo"></span>Tres Deseos</button>
+<nav><button id="random" title="Generar un problema aleatorio"><span>Nuevo reto</span></button><button id="sound"></button><button id="help" title="Cómo jugar"></button><button id="settings" title="Ajustes"></button></nav></header>
+<section id="level"><div class="divider">Reto aleatorio</div>
+<h1>¿Se pueden cumplir todas?</h1><div id="progress" aria-live="polite"></div></section>
+<div id="cards"></div>
+<section id="hand"><div class="divider">Tus fichas</div><div id="coins"></div>
+<p>Pulsa una ficha para darle la vuelta</p></section>
+<footer><button id="reset">Reiniciar</button><button class="primary" id="check">Comprobar</button><button id="hint">Pista</button></footer>
+<button id="impossible">Creo que es imposible</button>
+</main><dialog></dialog>
+<script type="module" src="/main.js"></script></body></html>
